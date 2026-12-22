@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>DownloadFolderWatcher</AssemblyName>
+    <RootNamespace>DownloadFolderWatcher</RootNamespace>
+    <Version>1.0.0</Version>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Product>Download Folder Watcher</Product>
+    <Description>Notices when a download has finished, shows where it came from and, only if you turn it on, sorts it into folders.</Description>
+  </PropertyGroup>
+  <Import Project="..\shared\Utility.props" />
+</Project>

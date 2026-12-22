@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Download Folder Watcher">
+  <rect width="256" height="256" rx="56" fill="#166534"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="17" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M128 54v90"/>
+    <path d="M92 110l36 36 36-36"/>
+    <path d="M60 156v28c0 8 6 14 14 14h108c8 0 14-6 14-14v-28"/>
+  </g>
+  <circle cx="196" cy="68" r="14" fill="#FFFFFF"/>
+</svg>
